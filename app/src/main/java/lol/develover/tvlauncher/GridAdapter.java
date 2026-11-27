@@ -34,6 +34,8 @@ final class GridAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
     private static final int TYPE_DOCK_FILLER = 2;
     private static final long FILLER_ID = Long.MIN_VALUE;
     private static final long FOCUS_ANIMATION_MS = 180;
+    /** Focus shadow on light themes: soft black instead of the white glow. */
+    private static final int LIGHT_PAGE_SHADOW = 0x66000000;
 
     private final List<AppEntry> dock = new ArrayList<>();
     private final List<AppEntry> others = new ArrayList<>();
@@ -58,9 +60,13 @@ final class GridAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
         this.dockShowsLabels = dockShowsLabels;
         this.focusScale = painter.focusScale();
         this.focusLift = painter.focusLift();
-        // LIFT casts a white glow like the original design; GLOW uses the theme accent.
-        this.glowColor = painter.theme.focus == Theme.Focus.GLOW
-                ? painter.focusColor() : context.getColor(R.color.card_glow);
+        // LIFT casts a white glow like the original design (a dark shadow on light pages, where
+        // white would vanish); GLOW uses the theme accent.
+        if (painter.theme.focus == Theme.Focus.GLOW) {
+            this.glowColor = painter.focusColor();
+        } else {
+            this.glowColor = painter.theme.isLight() ? LIGHT_PAGE_SHADOW : context.getColor(R.color.card_glow);
+        }
         setHasStableIds(true);
     }
 
@@ -210,6 +216,7 @@ final class GridAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
             boolean hasLabel = painter.theme.labels != Theme.Labels.NEVER && (!inDock || dockShowsLabels);
             label.setVisibility(hasLabel ? View.VISIBLE : View.GONE);
             label.setTextColor(painter.theme.text);
+            label.setShadowLayer(4f, 0f, 1f, painter.labelShadow());
             painter.applyFonts(label);
 
             view.setOnClickListener(v -> {

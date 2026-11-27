@@ -11,8 +11,8 @@ android {
         minSdk = 30
         targetSdk = 36
         // Bump both for every release. adb-tv-studio requires versionCode 2+ for themes.
-        versionCode = 2
-        versionName = '1.1.0'
+        versionCode = 3
+        versionName = '1.1.1'
     }
 
     // Release key comes from the environment (GitHub secrets in CI, never committed).

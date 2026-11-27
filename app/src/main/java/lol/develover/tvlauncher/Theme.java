@@ -140,6 +140,11 @@ final class Theme {
         return theme;
     }
 
+    /** Light page (e.g. a paper theme): shadows and glows switch to dark so they stay visible. */
+    boolean isLight() {
+        return androidx.core.graphics.ColorUtils.calculateLuminance(background) > 0.5;
+    }
+
     /** Secondary text: the text colour at 70%. */
     int textSecondary() {
         return withAlpha(text, 0.7f);

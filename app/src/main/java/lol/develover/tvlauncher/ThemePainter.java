@@ -83,9 +83,17 @@ final class ThemePainter {
         }
     }
 
-    /** Ring and glow colour: the theme accent, or white for "auto". */
+    /** Ring and glow colour: the theme accent; for "auto", white on dark pages and the text colour on light ones. */
     int focusColor() {
-        return theme.accent == null ? context.getColor(R.color.card_ring) : theme.accent;
+        if (theme.accent != null) {
+            return theme.accent;
+        }
+        return theme.isLight() ? opaque(theme.text) : context.getColor(R.color.card_ring);
+    }
+
+    /** Shadow under app names: dark on dark pages, none on light ones (a dark halo looks smudged there). */
+    int labelShadow() {
+        return theme.isLight() ? Color.TRANSPARENT : context.getColor(R.color.text_shadow);
     }
 
     float focusScale() {
