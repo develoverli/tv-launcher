@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glass pill in the header. Icon and label are set in code. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/pill_height"
+    android:background="@drawable/pill_bg"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/pill_padding_start"
+    android:paddingEnd="@dimen/pill_padding_end">
+
+    <ImageView
+        android:id="@+id/pill_icon"
+        android:layout_width="@dimen/pill_icon"
+        android:layout_height="@dimen/pill_icon"
+        android:duplicateParentState="true"
+        android:importantForAccessibility="no"
+        android:tint="@color/focus_content" />
+
+    <TextView
+        android:id="@+id/pill_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/pill_icon_gap"
+        android:duplicateParentState="true"
+        android:fontFamily="@font/outfit_medium"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:textColor="@color/focus_content"
+        android:textSize="14sp" />
+</LinearLayout>

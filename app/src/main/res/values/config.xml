@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default dock, in this order, until the user edits it on the TV. Packages that are not
+         installed are skipped and only the first dock_capacity installed ones are shown. -->
+    <string-array name="top_shelf_packages">
+        <item>com.netflix.ninja</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.amazon.amazonvideo.livingroom</item>
+        <item>com.hbo.hbonow</item>
+        <item>com.google.android.youtube.tv</item>
+    </string-array>
+
+    <!-- Never listed. Settings is reached through its pill. -->
+    <string-array name="hidden_packages">
+        <item>com.android.tv.settings</item>
+    </string-array>
+
+    <string name="settings_package">com.android.tv.settings</string>
+    <string name="action_view_inputs">com.android.tv.action.VIEW_INPUTS</string>
+
+    <string name="time_pattern_12">h:mm</string>
+    <string name="time_pattern_24">HH:mm</string>
+
+    <integer name="grid_columns">4</integer>
+    <integer name="dock_capacity">4</integer>
+
+    <!-- Greeting boundaries, as hours of the day. -->
+    <integer name="morning_starts">5</integer>
+    <integer name="afternoon_starts">12</integer>
+    <integer name="evening_starts">19</integer>
+
+    <!-- Choices cycled in the launcher settings; 0 turns the screensaver off. -->
+    <integer-array name="rotation_minutes">
+        <item>5</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
+    <integer name="default_rotation_minutes">15</integer>
+    <integer-array name="screensaver_minutes">
+        <item>0</item>
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+    </integer-array>
+    <integer name="default_screensaver_minutes">5</integer>
+
+    <!-- Folder under the app's external files dir that holds the wallpaper photos. -->
+    <string name="wallpaper_dir">wallpapers</string>
+    <!-- Longest side a wallpaper is decoded at. -->
+    <integer name="wallpaper_max_px">1920</integer>
+</resources>

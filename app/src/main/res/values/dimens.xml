@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen is 960x540dp on a 1080p panel at 320dpi. -->
+    <dimen name="screen_margin">56dp</dimen>
+
+    <!-- Header: greeting, clock and date on the left, pills on the right. -->
+    <dimen name="header_top">26dp</dimen>
+    <dimen name="greeting_gap">4dp</dimen>
+    <dimen name="clock_suffix_gap">6dp</dimen>
+    <dimen name="header_divider_height">26dp</dimen>
+    <dimen name="header_divider_gap">16dp</dimen>
+    <dimen name="pills_top">58dp</dimen>
+    <dimen name="pill_height">42dp</dimen>
+    <dimen name="pill_gap">10dp</dimen>
+    <dimen name="pill_padding_start">18dp</dimen>
+    <dimen name="pill_padding_end">20dp</dimen>
+    <dimen name="pill_icon">18dp</dimen>
+    <dimen name="pill_icon_gap">12dp</dimen>
+
+    <!-- Top of the dock cards while the dock has focus; the grid rises by dock_shift when it takes focus. -->
+    <dimen name="dock_top">362dp</dimen>
+    <dimen name="dock_shift">152dp</dimen>
+    <!-- Extra space between the dock and the first grid row. -->
+    <dimen name="dock_gap">33dp</dimen>
+    <dimen name="dock_padding">14dp</dimen>
+    <dimen name="dock_radius">27dp</dimen>
+    <dimen name="dock_stroke">1dp</dimen>
+    <!-- Big app name above the dock: its box ends this far above the dock row. -->
+    <dimen name="hero_title_gap">30dp</dimen>
+
+    <dimen name="grid_side_padding">56dp</dimen>
+    <dimen name="card_margin_h">16dp</dimen>
+    <dimen name="card_margin_v">12dp</dimen>
+    <dimen name="card_radius">14dp</dimen>
+    <dimen name="card_ring">2dp</dimen>
+    <dimen name="card_focus_lift">16dp</dimen>
+    <dimen name="card_label_gap">8dp</dimen>
+
+    <dimen name="dialog_width">420dp</dimen>
+    <dimen name="dialog_radius">24dp</dimen>
+    <dimen name="dialog_padding">20dp</dimen>
+    <dimen name="dialog_stroke">1dp</dimen>
+    <dimen name="menu_row_height">44dp</dimen>
+    <dimen name="menu_row_radius">14dp</dimen>
+    <dimen name="menu_row_padding">18dp</dimen>
+    <dimen name="menu_row_gap">4dp</dimen>
+
+    <!-- Screensaver clock: how far from each edge it may wander to avoid burn-in. -->
+    <dimen name="screensaver_margin">64dp</dimen>
+</resources>

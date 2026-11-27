@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'lol.develover.tvlauncher'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'lol.develover.tvlauncher'
+        minSdk = 30
+        targetSdk = 36
+        // Bump both for every release. adb-tv-studio requires versionCode 2+ for themes.
+        versionCode = 2
+        versionName = '1.1.0'
+    }
+
+    // Release key comes from the environment (GitHub secrets in CI, never committed).
+    // Without it, release builds fall back to unsigned and only debug builds install.
+    def keystore = System.getenv('TV_LAUNCHER_KEYSTORE')
+    signingConfigs {
+        if (keystore) {
+            release {
+                storeFile = file(keystore)
+                storePassword = System.getenv('TV_LAUNCHER_KEYSTORE_PASSWORD')
+                keyAlias = System.getenv('TV_LAUNCHER_KEY_ALIAS')
+                keyPassword = System.getenv('TV_LAUNCHER_KEY_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            if (keystore) {
+                signingConfig = signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+}

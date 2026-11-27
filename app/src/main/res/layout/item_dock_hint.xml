@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fills the rest of the dock row. Height is set in code to match the cards. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_marginStart="@dimen/card_margin_h"
+    android:layout_marginTop="@dimen/card_margin_v"
+    android:layout_marginEnd="@dimen/card_margin_h"
+    android:layout_marginBottom="@dimen/card_margin_v"
+    android:focusable="false"
+    android:fontFamily="@font/outfit_regular"
+    android:gravity="center"
+    android:text="@string/dock_hint"
+    android:textColor="@color/text_tertiary"
+    android:textSize="14sp" />

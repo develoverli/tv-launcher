@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_tertiary">#8CFFFFFF</color>
+    <color name="text_on_focus">#FF0B0B0C</color>
+    <color name="text_shadow">#99000000</color>
+
+    <color name="card_placeholder">#FF2C2C2E</color>
+    <color name="card_ring">#F2FFFFFF</color>
+    <color name="card_glow">#FFFFFFFF</color>
+    <color name="tile_default">#FF3A3A3C</color>
+
+    <color name="dock_fill">#FF151517</color>
+    <color name="dock_stroke">#14FFFFFF</color>
+
+    <color name="glass_fill">#1FFFFFFF</color>
+    <color name="glass_stroke">#29FFFFFF</color>
+    <color name="glass_focus">#FFF5F5F7</color>
+    <color name="divider">#33FFFFFF</color>
+
+    <color name="dialog_fill">#F21C1C1E</color>
+
+    <!-- Darkens a photo wallpaper so text and the accent glow stay legible over it. -->
+    <color name="wallpaper_veil">#8C000000</color>
+    <color name="screensaver_veil">#D9000000</color>
+</resources>
